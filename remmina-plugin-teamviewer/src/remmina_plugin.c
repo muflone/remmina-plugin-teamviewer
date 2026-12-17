@@ -94,7 +94,7 @@ static gboolean remmina_plugin_teamviewer_open_connection(RemminaProtocolWidget 
   // The password to authenticate with
   option_str = GET_PLUGIN_STRING("password");
   if (option_str) {
-    ADD_ARGUMENT("--Password", option_str);
+    ADD_ARGUMENT("-p", option_str);
   }
   // End of the arguments list
   ADD_ARGUMENT(NULL, NULL);
